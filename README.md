@@ -10,7 +10,7 @@ My goal is to strengthen my problem-solving skills, understand fundamental DSA c
 | Topic | Problems Solved |
 |---|---:|
 | Arrays | 0 |
-| Strings | 0 |
+| Strings | 1 |
 | Binary Search | 0 |
 | Linked Lists | 0 |
 | Stack & Queue | 0 |
@@ -27,6 +27,8 @@ My goal is to strengthen my problem-solving skills, understand fundamental DSA c
 ## Language
 
 - C++
+- Python
+- Java
 
 ## Goals
 
